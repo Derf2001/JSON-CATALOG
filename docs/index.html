@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>MovieApp para Roku | MovieApp</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Sora:wght@700;800&display=swap"><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png">
 </head>
 
 <body>
@@ -13,22 +13,12 @@
         <nav><a href="index.html" aria-current=page>Inicio</a><a href="privacidad.html">Privacidad</a><a
                 href="terminos.html">Términos de uso</a><a href="soporte.html">Soporte</a></nav>
     </header>
-    <main>
-        <h1>MovieApp para Roku</h1><img src="icon.png" alt="Logotipo de MovieApp" width="540" height="405">
-        <p>Aplicación para Roku que reúne en tu televisor catálogos de películas, series y TV obtenidos de complementos
-            y servicios de terceros.</p>
-        <h2>Funciones</h2>
-        <p>Búsqueda, fichas de títulos, temporadas y episodios, selección de fuentes, pistas de audio y subtítulos, e
-            instalación de complementos desde tu teléfono en la misma red local.</p>
-        <h2>Requisitos</h2>
-        <p>Un dispositivo Roku, conexión a internet y una licencia activa.</p>
-        <h2>Activación</h2>
-        <p>Al abrir la app verás el código de tu dispositivo. Envíalo al administrador para activar o renovar tu
-            licencia mensual.</p>
-        <h2>Sobre el contenido</h2>
-        <p>Los catálogos y enlaces provienen de terceros. Su disponibilidad y calidad pueden cambiar.</p>
-    </main>
-    <footer>MovieApp © 2026. Contacto: <a href="mailto:CORREO_DE_CONTACTO">efren.20011004@gmail.com</a>. Roku es una marca de
+    <main class="home"><section class="hero"><div><h1>Tu noche de cine empieza aquí</h1><p>MovieApp reúne en tu Roku catálogos de películas, series y TV de complementos y servicios de terceros.</p><a class="btn" href="#vistas">Ver la app por dentro</a></div><img src="icon.png" alt="Logotipo de MovieApp" width="540" height="405"></section>
+<section id="vistas"><h2>La app por dentro</h2><div class="strip"><figure><button class="shot" aria-label="Ampliar: Inicio"><span>Captura pendiente</span><img src="capturas/1.jpg" alt="Inicio" onerror="this.remove()"></button><figcaption>Inicio</figcaption></figure><figure><button class="shot" aria-label="Ampliar: Detalles del título"><span>Captura pendiente</span><img src="capturas/2.jpg" alt="Detalles del título" onerror="this.remove()"></button><figcaption>Detalles del título</figcaption></figure><figure><button class="shot" aria-label="Ampliar: Búsqueda"><span>Captura pendiente</span><img src="capturas/3.jpg" alt="Búsqueda" onerror="this.remove()"></button><figcaption>Búsqueda</figcaption></figure><figure><button class="shot" aria-label="Ampliar: Episodios"><span>Captura pendiente</span><img src="capturas/4.jpg" alt="Episodios" onerror="this.remove()"></button><figcaption>Episodios</figcaption></figure><figure><button class="shot" aria-label="Ampliar: Reproductor"><span>Captura pendiente</span><img src="capturas/5.jpg" alt="Reproductor" onerror="this.remove()"></button><figcaption>Reproductor</figcaption></figure><figure><button class="shot" aria-label="Ampliar: Complementos"><span>Captura pendiente</span><img src="capturas/6.jpg" alt="Complementos" onerror="this.remove()"></button><figcaption>Complementos</figcaption></figure></div></section>
+<section class="cards"><article><h3>Encuentra qué ver</h3><p>Busca títulos y consulta sus fichas, temporadas y episodios.</p></article><article><h3>Reproduce a tu manera</h3><p>Elige la fuente, la pista de audio y los subtítulos.</p></article><article><h3>Agrega complementos</h3><p>Instálalos desde tu teléfono, conectado a la misma red.</p></article></section>
+<section><h2>Activa tu dispositivo</h2><ol class="steps"><li>Abre MovieApp en tu Roku y copia el código que aparece.</li><li>Envíalo al administrador para activar o renovar tu licencia mensual.</li><li>Vuelve a abrir la app y empieza a explorar.</li></ol><p class="note">Necesitas un Roku, internet y una licencia activa. Los catálogos y enlaces provienen de terceros; su disponibilidad y calidad pueden cambiar.</p></section></main>
+<dialog onclick="this.close()"><img alt=""></dialog><script>document.querySelectorAll('.shot').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');if(!i)return;const d=document.querySelector('dialog'),v=d.firstChild;v.src=i.src;v.alt=i.alt;d.showModal()})</script>
+    <footer>MovieApp © 2026. Contacto: <a href="mailto:efren.20011004@gmail.com">efren.20011004@gmail.com</a>. Roku es una marca de
         Roku, Inc.; MovieApp no está afiliada a Roku.</footer>
 </body>
 
